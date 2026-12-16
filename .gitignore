@@ -1,0 +1,15 @@
+# Logs, downloaded images and local backups
+*.log
+opencore-*.txt
+*.rdr
+*.dmg
+*.iso
+*.zip
+*.bak
+EFI/OC/config-backup*.plist
+EFI/OC/config-before*.plist
+EFI/OC/config.private.plist
+EFI/OC/Logs/
+EFI/OC/Tools/
+.DS_Store
+Thumbs.db
